@@ -1,0 +1,6 @@
+{
+  "name": "MPC Plugin Studio",
+  "description": "Custom audio plugin DSP workbench, Q-Link mapper, touchscreen layout designer, and SDK project generator for Akai MPC standalone hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
